@@ -5,6 +5,7 @@ export interface Project {
   col1Image1: string;
   col1Image2: string;
   col2Image: string;
+  link?: string;
 }
 
 export const projects: Project[] = [
@@ -14,7 +15,8 @@ export const projects: Project[] = [
     category: 'Client',
     col1Image1:'P1-3.png',
     col1Image2:'P1-2.png',
-    col2Image:'P1-1.png'
+    col2Image:'P1-1.png',
+    link: 'https://ai-code-collaborator.vercel.app/',
   },
   {
     number: '02',
@@ -23,6 +25,7 @@ export const projects: Project[] = [
     col1Image1:'P2-3.png',   
     col1Image2:'P2-1.png',    
     col2Image:'P2-2.png',
+    link: 'https://habi-trek.vercel.app/',
   },
   {
     number: '03',
@@ -31,6 +34,7 @@ export const projects: Project[] = [
     col1Image1:'P3-3.png',   
     col1Image2:'P3-1.png',    
     col2Image:'P3-2.png',
+    link: '#',
   },
 ];
 

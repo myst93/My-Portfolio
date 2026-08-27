@@ -47,7 +47,7 @@ function ProjectCard({ project, index, total }: ProjectCardProps) {
             </h3>
           </div>
           <div className="ml-auto">
-            <LiveProjectButton />
+            <LiveProjectButton href={project.link} />
           </div>
         </div>
 
