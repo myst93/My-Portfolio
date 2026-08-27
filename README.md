@@ -23,7 +23,7 @@
 Welcome to my personal developer portfolio! Designed with a sleek **dark luxury aesthetic**, smooth typography, and micro-interactions, this web application highlights my full-stack software development projects, technical skills, industry experience, and direct resume access.
 
 - **GitHub Repository**: [myst93/My-Portfolio](https://github.com/myst93/My-Portfolio)
-- **Live Demo**: [parth3d.com](https://leetcode.com/parthoberai/) 
+- **Live Demo**: [parth3d.com]([https://leetcode.com/parthoberai/](https://my-portfolio-kappa-eight-zivvomfq1u.vercel.app/)) 
 
 ---
 
