@@ -29,13 +29,22 @@ export const projects: Project[] = [
   },
   {
     number: '03',
+    name: 'PC Inventory Management System',
+    category: 'Client',
+    col1Image1:'P4-3.png',   
+    col1Image2:'P4-1.png',    
+    col2Image:'P4-2.png',
+    link: 'https://it-mangement-system-liart.vercel.app/',
+  },
+  {
+    number: '04',
     name: 'ASR Avaition-2',
     category: 'Client',
     col1Image1:'P3-3.png',   
     col1Image2:'P3-1.png',    
     col2Image:'P3-2.png',
     link: '#',
-  },
+  }
 ];
 
 export const services = [
