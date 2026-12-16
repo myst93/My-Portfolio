@@ -1,81 +1,35 @@
-export interface Project {
-  number: string;
-  name: string;
-  category: 'Client' | 'Personal';
-  col1Image1: string;
-  col1Image2: string;
-  col2Image: string;
-  link?: string;
-}
-
-export const projects: Project[] = [
+export const projects = [
   {
-    number: '01',
-    name: 'CodeFusion- AI Code Collabrative',
-    category: 'Client',
-    col1Image1:'P1-3.png',
-    col1Image2:'P1-2.png',
-    col2Image:'P1-1.png',
-    link: 'https://ai-code-collaborator.vercel.app/',
+    name: 'Atlas',
+    type: 'AI document assistant',
+    overview: 'Ask a question across PDFs and follow each citation back to the page that supports the answer.',
+    detail: 'I combined BM25 keyword matches with FAISS vector search using reciprocal rank fusion. A cross-encoder reranks the passages before FastAPI streams the answer to React. I use LangSmith traces and RAGAS checks to tell when retrieval missed a passage and when an answer went beyond the evidence.',
+    stack: 'Python · LangGraph · FAISS · React',
+    href: 'https://github.com/myst93/Atlas-AI-document-assistant',
   },
   {
-    number: '02',
-    name: 'Habitrek',
-    category: 'Personal',
-    col1Image1:'P2-3.png',   
-    col1Image2:'P2-1.png',    
-    col2Image:'P2-2.png',
-    link: 'https://habi-trek.vercel.app/',
+    name: 'Jeevo',
+    type: 'WhatsApp health assistant',
+    overview: 'People can ask health questions in 10 Indian languages through a chat app they already use.',
+    detail: 'I used Sentence Transformers to find relevant passages in ChromaDB. Async FastAPI endpoints handle incoming WhatsApp messages, and Redis caches repeated reads from PostgreSQL. I packaged the backend and both data services with Docker Compose.',
+    stack: 'FastAPI · ChromaDB · PostgreSQL · Redis',
+    href: 'https://github.com/myst93/Jeevo',
   },
   {
-    number: '03',
-    name: 'PC Inventory Management System',
-    category: 'Client',
-    col1Image1:'P4-3.png',   
-    col1Image2:'P4-1.png',    
-    col2Image:'P4-2.png',
-    link: 'https://it-mangement-system-liart.vercel.app/',
+    name: 'CodeFusion',
+    type: 'Collaborative editor',
+    overview: 'Four developers can share an editor, run code in five languages and ask Gemini to explain a selection.',
+    detail: 'I connected Monaco Editor to Socket.IO rooms so edits propagate to teammates in the same session. The execution service runs JavaScript, Python, C++, Java and Go. I deployed it on EC2 with Docker.',
+    stack: 'React · Node.js · Socket.IO · Docker',
+    href: 'https://github.com/myst93/AI-Code-Collaborator',
+    demo: 'https://ai-code-collaborator.vercel.app/',
   },
   {
-    number: '04',
-    name: 'ASR Avaition-2',
-    category: 'Client',
-    col1Image1:'P3-3.png',   
-    col1Image2:'P3-1.png',    
-    col2Image:'P3-2.png',
-    link: '#',
-  }
-];
-
-export const services = [
-  {
-    number: '01',
-    name: 'Full-Stack Web Development',
-    description:
-      'Crafting modern, responsive web applications using React.js, Next.js, and TypeScript with sleek UI/UX and seamless cross-platform performance.',
-  },
-  {
-    number: '02',
-    name: 'Backend & API Architecture',
-    description:
-      'Building scalable server-side systems, RESTful APIs, authentication flows, and structured database architectures with Node.js, Express, MongoDB, and SQL.',
-  },
-  {
-    number: '03',
-    name: 'Real-Time & AI Integration',
-    description:
-      'Developing interactive real-time features using WebSockets and seamlessly integrating AI models & intelligent automation into web apps.',
-  },
-  {
-    number: '04',
-    name: 'Cloud & DevOps Deployment',
-    description:
-      'Containerizing applications using Docker, configuring CI/CD pipelines, and hosting scalable solutions on AWS cloud infrastructure.',
-  },
-  {
-    number: '05',
-    name: 'System Design & Optimization',
-    description:
-      'Structuring clean maintainable codebases, optimizing database query performance, and applying strong Data Structures & Algorithms logic.',
+    name: 'HabiTrek',
+    type: 'Travel booking platform',
+    overview: 'Travelers browse stays and hosts manage their listings in one place.',
+    detail: 'I built reusable React components for listing pages and forms. On the server, Express routes handle listing changes and Mongoose validates the data before saving it to MongoDB.',
+    stack: 'React · Express · MongoDB',
+    demo: 'https://habi-trek.vercel.app/',
   },
 ];
