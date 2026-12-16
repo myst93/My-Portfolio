@@ -1,23 +1,19 @@
-export interface ExperienceItem {
-  period: string;
-  role: string;
-  company: string;
-  description: string;
-}
-
-export const experience: ExperienceItem[] = [
+export const experience = [
   {
-    period: 'Aug 2025 -- Oct 2025',
+    period: 'Aug – Oct 2025',
     role: 'Full Stack Developer Intern',
     company: 'ASR Aviation',
-    description:
-      'Worked as a Full Stack Developer at ASR Aviation, where I contributed to the development of a full-stack charter booking platform. My role involved working on both the front-end and back-end of the application, utilizing technologies such as React.js, Node.js, Express.js, MongoDB, and SQL databases.',
+    image: '/P3-1.png',
+    alt: 'ASR charter booking homepage',
+    description: 'I built reusable React components for four aircraft categories and connected charter booking screens to Node.js APIs.',
   },
   {
-    period: 'Apr 2025 -- Jun 2025',
+    period: 'Apr – Jun 2025',
     role: 'Software Developer Trainee',
     company: 'DRDO',
-    description:
-      'Worked as a Software Developer Trainee at DRDO, where I contributed to the development of various software applications. My role involved working on both the front-end and back-end of the application, utilizing technologies such as Java, JavaScript, TypeScript, React.js, Node.js, Express.js, MongoDB, and SQL databases.',
+    image: '/P4-1.png',
+    alt: 'Inventory management sign-in screen',
+    description: 'I built a shared inventory for 50+ IT assets across five departments. I wrote 15+ Express endpoints and used JWTs and role-based permissions to control who could view and update records.',
+    demo: 'https://it-mangement-system-liart.vercel.app/',
   },
 ];
