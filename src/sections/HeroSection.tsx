@@ -61,7 +61,7 @@ export default function HeroSection() {
           <FadeIn delay={0.6} y={30}>
             <img
               src={PORTRAIT_URL}
-              alt="Parth Oberai"
+              alt="Parth, 3D creator portrait"
               className="w-full h-auto select-none pointer-events-none block mx-auto"
               draggable={false}
             />
@@ -76,7 +76,7 @@ export default function HeroSection() {
             className="text-[#D7E2EA] font-light uppercase tracking-wide leading-snug max-w-[160px] sm:max-w-[220px] md:max-w-[260px]"
             style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
           >
-            I build full-stack apps, real-time editors and AI tools that show where their answers come from.
+            A developer driven by turning ideas into impactful digital experiences through code, creativity, and technology.
           </p>
         </FadeIn>
         <FadeIn delay={0.5} y={20} className="flex flex-col sm:flex-row items-end sm:items-center gap-3">

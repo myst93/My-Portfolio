@@ -18,7 +18,7 @@ export const SKILLS_DATA: SkillCategory[] = [
       { name: 'JavaScript (ES6+)', featured: true },
       { name: 'TypeScript', featured: true },
       { name: 'Java', featured: true },
-      { name: 'Python', featured: true },
+      { name: 'Python' },
       { name: 'C / C++' },
       { name: 'SQL' },
       { name: 'HTML5 & CSS3' },
@@ -38,23 +38,11 @@ export const SKILLS_DATA: SkillCategory[] = [
   {
     title: 'Backend & APIs',
     skills: [
-      { name: 'FastAPI', featured: true },
       { name: 'Node.js', featured: true },
       { name: 'Express.js', featured: true },
       { name: 'RESTful APIs', featured: true },
       { name: 'GraphQL' },
       { name: 'WebSockets (Real-time)' },
-    ],
-  },
-  {
-    title: 'AI & Retrieval',
-    skills: [
-      { name: 'Retrieval-Augmented Generation (RAG)', featured: true },
-      { name: 'LangChain', featured: true },
-      { name: 'FAISS & ChromaDB' },
-      { name: 'Sentence Transformers' },
-      { name: 'BM25 & reranking' },
-      { name: 'Gemini & Groq APIs' },
     ],
   },
   {
