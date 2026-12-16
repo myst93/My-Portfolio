@@ -1,4 +1,4 @@
-import { Instagram, Twitter, Linkedin, Dribbble, ArrowUpRight } from 'lucide-react';
+import { Instagram, Github, Linkedin, ArrowUpRight } from 'lucide-react';
 import FadeIn from '../components/FadeIn';
 import ContactButton from '../components/ContactButton';
 import ResumeButton from '../components/ResumeButton';
@@ -18,8 +18,8 @@ const Leetcode = ({ size = 24, className = '' }: { size?: number | string; class
 const SOCIALS = [
   { icon: Leetcode, label: "LeetCode", href: "https://leetcode.com/u/PARTHOBERAI/" },
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/parth_oberoi13/' },
-  { icon: Twitter, label: 'Twitter', href: 'https://twitter.com' },
-  { icon: Linkedin, label: 'LinkedIn', href: 'https://linkedin.com' },
+  { icon: Github, label: 'GitHub', href: 'https://github.com/myst93' },
+  { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/parth-oberai/' },
   // { icon: Dribbble, label: 'Dribbble', href: 'https://dribbble.com' },
 ];
 
